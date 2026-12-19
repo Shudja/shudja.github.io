@@ -23,7 +23,7 @@ function filterPapers() {
     for (const paper of section.querySelectorAll('.paper')) {
       // Keep the search scoped to titles, authors and citation metadata.
       const text = normalize(Array.from(paper.children)
-        .filter(node => !node.matches('details'))
+        .filter(node => !node.matches('.abstract'))
         .map(node => node.textContent).join(' '));
       paper.hidden = !selected || !terms.every(term => text.includes(term));
       if (!paper.hidden) found++;
