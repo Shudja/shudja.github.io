@@ -21,7 +21,10 @@ function filterPapers() {
     const selected = category === 'all' || category === section.id;
     let found = 0;
     for (const paper of section.querySelectorAll('.paper')) {
-      const text = normalize(paper.textContent);
+      // Keep the search scoped to titles, authors and citation metadata.
+      const text = normalize(Array.from(paper.children)
+        .filter(node => !node.matches('details'))
+        .map(node => node.textContent).join(' '));
       paper.hidden = !selected || !terms.every(term => text.includes(term));
       if (!paper.hidden) found++;
     }
