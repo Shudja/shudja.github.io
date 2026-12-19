@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" fill="none">
+  <defs>
+    <pattern id="guides" width="75" height="170" x="12.5" patternUnits="userSpaceOnUse">
+      <path d="M37.5 0V170" stroke="#577991" stroke-opacity=".3" stroke-dasharray="2 4"/>
+    </pattern>
+    <circle id="dot" r="5.4" stroke="#e2ebf2" stroke-width="1.5"/>
+  </defs>
+  <path fill="#e2ebf2" d="M0 0h400v170H0z"/>
+  <path fill="url(#guides)" d="M0 0h400v170H0z"/>
+  <g stroke="#8ba7bb" stroke-width="2">
+    <path d="M-5 30H50C86 30 89 85 125 85S164 140 200 140H275C311 140 314 85 350 85H405"/>
+    <path d="M-5 85H50C86 85 89 30 125 30H200C236 30 239 85 275 85S314 140 350 140H405"/>
+  </g>
+  <g fill="#88a5bb">
+    <use href="#dot" x="50" y="30"/><use href="#dot" x="125" y="85"/><use href="#dot" x="200" y="140"/><use href="#dot" x="275" y="140"/><use href="#dot" x="350" y="85"/>
+    <use href="#dot" x="50" y="85"/><use href="#dot" x="125" y="30"/><use href="#dot" x="200" y="30"/><use href="#dot" x="275" y="85"/><use href="#dot" x="350" y="140"/>
+  </g>
+  <path d="M-5 140H125C161 140 164 85 200 85S239 30 275 30H405" stroke="#295578" stroke-width="3"/>
+  <g fill="#204c6f">
+    <use href="#dot" x="50" y="140"/><use href="#dot" x="125" y="140"/><use href="#dot" x="200" y="85"/><use href="#dot" x="275" y="30"/><use href="#dot" x="350" y="30"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" stroke="#bc8b5b" stroke-width=".9" opacity=".35"/>
+    </pattern>
+    <pattern id="hatch" width="5" height="5" patternTransform="rotate(35)" patternUnits="userSpaceOnUse">
+      <path d="M0 0V5" stroke="#ad612c" stroke-width="1.5"/>
+    </pattern>
+    <linearGradient id="ochre" x2="0" y2="1">
+      <stop stop-color="#d79049" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#d79049" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <path fill="#f6ead8" d="M0 0h400v170H0z"/>
+  <path fill="url(#grid)" d="M0 0h400v170H0z"/>
+  <path d="M-5 134C90 134 87 34 151 34S210 134 333 134" fill="url(#ochre)" stroke="#b9783a" stroke-width="2"/>
+  <path d="M42 134C186 134 186 63 248 63S309 134 411 134" fill="url(#hatch)" stroke="#95512b" stroke-width="2.2"/>
+  <path d="M0 134H400" stroke="#995726" stroke-width="1.3"/>
+  <path d="M151 34v100m97-71v71" stroke="#95512b" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <circle cx="151" cy="34" r="5.7" fill="#b56a28" stroke="#faecd6" stroke-width="1.5"/>
+  <circle cx="248" cy="63" r="5.7" fill="#904920" stroke="#faecd6" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" fill="none">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".9" fill="#447969" opacity=".3"/>
+    </pattern>
+    <circle id="point" r="5.4" fill="#e0eee7" stroke="#296353" stroke-width="2"/>
+  </defs>
+  <path fill="#dfede6" d="M0 0h400v170H0z"/>
+  <path fill="url(#dots)" d="M0 0h400v170H0z"/>
+  <g stroke="#628f80" stroke-width="1.4" opacity=".68">
+    <path d="M66 87C126 87 113 130 172 130S225 110 276 110H410"/>
+    <path d="M172 130C224 130 221 152 276 152H410"/>
+    <path d="M172 46C224 46 221 19 276 19H410"/>
+    <path stroke-dasharray="4 4" d="M66 87H420"/>
+  </g>
+  <path stroke="#155545" stroke-width="3" d="M-10 87H66C126 87 113 46 172 46S221 65 276 65H410"/>
+  <g fill="#7fa798">
+    <circle cx="172" cy="130" r="5"/>
+    <circle cx="276" cy="110" r="5"/>
+    <circle cx="276" cy="152" r="5"/>
+    <circle cx="276" cy="19" r="5"/>
+  </g>
+  <use href="#point" x="66" y="87"/><use href="#point" x="172" y="46"/>
+  <circle cx="276" cy="65" r="16" fill="#e0eee7" stroke="#296353" stroke-opacity=".44"/>
+  <circle cx="276" cy="65" r="8" fill="#145846"/>
+</svg>
